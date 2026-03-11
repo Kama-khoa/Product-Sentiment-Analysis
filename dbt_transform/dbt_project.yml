@@ -1,0 +1,37 @@
+name: 'sentiment_pipeline'
+version: '1.0.0'
+config-version: 2
+
+profile: 'sentiment_pipeline'
+
+model-paths: ["models"]
+seed-paths: ["seeds"]
+test-paths: ["tests"]
+analysis-paths: ["analyses"]
+macro-paths: ["macros"]
+
+target-path: "target"
+clean-targets: ["target", "dbt_packages"]
+
+models:
+  sentiment_pipeline:
+    staging:
+      +materialized: view
+      +schema: staging
+    intermediate:
+      +materialized: table
+      +schema: intermediate
+    marts:
+      +materialized: table
+      +schema: marts
+      +partition_by:
+        field: ranking_date
+        data_type: date
+
+seeds:
+  sentiment_pipeline:
+    vn_slang_dictionary:
+      +column_types:
+        slang_word: string
+        standard_word: string
+        category: string

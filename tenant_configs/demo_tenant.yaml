@@ -1,0 +1,39 @@
+tenant_id: demo
+display_name: "Tech Products Vietnam Demo"
+
+crawl:
+  max_videos_per_keyword: 200
+  max_comments_per_video: 100
+  language: vi
+  region_code: VN
+
+categories:
+  smartphone:
+    keywords:
+      - "review Samsung Galaxy S24"
+      - "review iPhone 15"
+      - "đánh giá Samsung Galaxy S24"
+      - "đánh giá iPhone 15"
+      - "review Xiaomi 14"
+      - "so sánh điện thoại 2024"
+
+  laptop:
+    keywords:
+      - "review MacBook Pro M3"
+      - "review Dell XPS 15"
+      - "review ASUS ROG 2024"
+      - "laptop gaming tốt nhất 2024"
+      - "so sánh laptop văn phòng"
+
+  headphone:
+    keywords:
+      - "review Sony WH-1000XM5"
+      - "review AirPods Pro 2"
+      - "đánh giá tai nghe chống ồn"
+      - "tai nghe không dây tốt nhất 2024"
+
+  smart_home:
+    keywords:
+      - "review robot hút bụi Xiaomi"
+      - "review loa thông minh Google Nest"
+      - "smarthome Việt Nam 2024"

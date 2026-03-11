@@ -1,0 +1,34 @@
+slang_word,standard_word,category
+pn,pin,hardware
+dt,điện thoại,product
+cam,camera,hardware
+màn,màn hình,hardware
+bf,bạn trai,person
+gf,bạn gái,person
+kb,không biết,expression
+oke,được rồi,expression
+ok,được rồi,expression
+vcl,rất tệ,sentiment
+vl,rất,intensifier
+cực,rất,intensifier
+siêu,rất,intensifier
+đỉnh,tuyệt vời,sentiment
+xịn,chất lượng tốt,sentiment
+chất,chất lượng tốt,sentiment
+tệ,chất lượng kém,sentiment
+lag,giật,issue
+ngon,tốt,sentiment
+đắt,giá cao,price
+rẻ,giá thấp,price
+pin trâu,pin bền,hardware_quality
+sạc nhanh,sạc nhanh,feature
+fps,khung hình,gaming
+ram,bộ nhớ ram,hardware
+rom,bộ nhớ trong,hardware
+hiệu năng,hiệu năng,feature
+nóng máy,nhiệt độ cao,issue
+máy nóng,nhiệt độ cao,issue
+giật,lag,issue
+mượt,mượt mà,quality
+sắc nét,độ phân giải cao,quality
+trâu,bền,quality
